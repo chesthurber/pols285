@@ -2,10 +2,7 @@
 
 # website settings
 website:
-  title: "Ches Thurber"                                # Your name
-  description: "Scholar of global conflict and security"   # A brief slogan (optional)
-  image: img/Thurber_Profile.jpg
-  
+  title: "POLS 285 - Intro to International Relations"                                # Your name
   favicon: img/icon-32.png
 
   
@@ -16,16 +13,13 @@ website:
     
     # your sub-pages
     right:
-      - text: "Book"
-        href: research/book/MaoGandhi.qmd
-      - text: "Research"
-        href: research/index.qmd
-      - text: "Teaching"
-        href: teaching/index.qmd
-      - text: "Media"
-        href: media/index.qmd
-      - text: "CV"
-        href: cv/index.qmd
+      - text: "Evaluation"
+        href: index.qmd#evaluation
+      - text: "Course Policies"
+        href: index.qmd#course-policies
+      - text: "Class Schedule"
+        href: index.qmd#class-schedule
+    
     
     # your social media handles
   
@@ -34,7 +28,7 @@ website:
   
   page-footer: 
     left: |
-      <span class="faux-block"> {{< fa brands creative-commons >}} {{< fa brands creative-commons-by >}} {{< fa brands creative-commons-sa >}} 2024 Ches Thurber</span>
+      <span class="faux-block"> {{< fa brands creative-commons >}} {{< fa brands creative-commons-by >}} {{< fa brands creative-commons-sa >}} 2027 Ches Thurber</span>
     
     center: |
       
