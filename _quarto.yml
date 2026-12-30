@@ -54,7 +54,7 @@ project:
   type: website
 
   preview: 
-    port: 22222
+    port: 22223
     browser: true
     watch-inputs: true
     navigate: true

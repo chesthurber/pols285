@@ -1,5 +1,5 @@
 ---
-title: "Ches Thurber"
+title: "POLS 285"
 subtitle: "International Relations<br>Conflict, Security, and Foreign Policy"
 image: "img/Thurber_Profile.jpg"
 about:
